@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Order Tracker</string>
+    <string name="login_subtitle">Track your takeaway orders</string>
+    <string name="select_role">Who are you?</string>
+    <string name="login_as_staff">I am Staff</string>
+    <string name="login_as_customer">I am a Customer</string>
+    <string name="welcome_staff">Staff Dashboard</string>
+    <string name="welcome_customer">My Orders</string>
+    <string name="logout">Logout</string>
+    <string name="your_orders">Your Orders</string>
+    <string name="avg_rating_placeholder">Avg rating: –</string>
+    <string name="add_order">+ Add New Order</string>
+    <string name="new_order">New Order</string>
+    <string name="customer_name_label">Customer Name</string>
+    <string name="customer_name_hint">Enter customer name</string>
+    <string name="staff_label">Created by</string>
+    <string name="restaurant_label">Restaurant</string>
+    <string name="submit_order">Submit Order</string>
+    <string name="cancel">Cancel</string>
+    <string name="status_label">Status:</string>
+    <string name="rate_service">Rate this order:</string>
+    <string name="thumbs_up">Thumbs up</string>
+    <string name="thumbs_down">Thumbs down</string>
+    <string name="tab_my_orders">My Orders</string>
+    <string name="tab_restaurants">Restaurants</string>
+    <string name="no_orders">No orders yet</string>
+
+    <string-array name="order_statuses">
+        <item>Pending</item>
+        <item>Ready</item>
+        <item>Collected</item>
+    </string-array>
+</resources>
