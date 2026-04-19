@@ -134,4 +134,21 @@ public class CustomerDashboardActivity extends AppCompatActivity {
         startActivity(new Intent(this, LoginActivity.class));
         finish();
     }
+    private void updateStatCounters(List<Order> orders) {
+        int pending   = 0;
+        int ready     = 0;
+        int collected = 0;
+
+        for (Order order : orders) {
+            switch (order.status) {
+                case "Pending":   pending++;   break;
+                case "Ready":     ready++;     break;
+                case "Collected": collected++; break;
+            }
+        }
+
+        ((TextView) findViewById(R.id.tvPendingCount)).setText(String.valueOf(pending));
+        ((TextView) findViewById(R.id.tvReadyCount)).setText(String.valueOf(ready));
+        ((TextView) findViewById(R.id.tvCollectedCount)).setText(String.valueOf(collected));
+    }
 }
